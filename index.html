@@ -85,16 +85,16 @@ h3{font-size:22px}
 /* nav */
 .nav{position:sticky;top:0;z-index:60;background:rgba(21,24,28,.97);backdrop-filter:blur(9px);
   border-bottom:1px solid var(--dline)}
-.nav-in{max-width:1180px;margin:0 auto;padding:9px 40px;display:flex;align-items:center;gap:14px}
-.brand{display:flex;align-items:center;gap:11px;margin-right:auto}
+.nav-in{max-width:1180px;margin:0 auto;padding:9px 40px;display:flex;align-items:center;gap:14px;flex-wrap:nowrap}
+.brand{display:flex;align-items:center;gap:11px;margin-right:auto;min-width:0}
 .brand img{height:50px;width:50px;border-radius:8px;object-fit:cover}
-.brand-t{font-family:'Archivo';font-weight:900;font-size:17px;color:#fff;text-transform:uppercase;line-height:1;letter-spacing:-.01em}
+.brand-t{font-family:'Archivo';font-weight:900;font-size:17px;color:#fff;text-transform:uppercase;line-height:1;letter-spacing:-.01em;white-space:nowrap;overflow:hidden}
 .brand-t small{display:block;font-weight:700;font-size:9.5px;letter-spacing:.12em;color:var(--green-l);margin-top:3px}
 .nav-links{display:flex;gap:22px;align-items:center}
 .nav-links a{font-weight:700;font-size:14px;letter-spacing:.02em;text-transform:uppercase;color:#E7E9ED}
 .nav-links a:hover{color:var(--green-l)}
 .nav-acts{display:flex;gap:7px;align-items:center}
-.nav-btn{font-weight:800;font-size:13.5px;letter-spacing:.02em;text-transform:uppercase;padding:9px 15px;border-radius:5px;cursor:pointer;border:2px solid transparent}
+.nav-btn{font-weight:800;font-size:13.5px;letter-spacing:.02em;text-transform:uppercase;padding:9px 15px;border-radius:5px;cursor:pointer;border:2px solid transparent;white-space:nowrap}
 .nav-quote{background:transparent;color:#fff;border-color:rgba(255,255,255,.28)}
 .nav-quote:hover{border-color:#fff}
 .nav-call{background:var(--green);color:#0A2110}
@@ -109,12 +109,13 @@ h3{font-size:22px}
   .nav-tog{display:block}
   .nav-in{padding:8px 18px;gap:8px}
 }
-@media(max-width:560px){.brand-t{font-size:15px}.brand img{height:42px;width:42px}.nav-btn{font-size:12px;padding:8px 11px}.nav-acts{gap:5px}}
-@media(max-width:400px){.nav-quote{display:none}}
+@media(max-width:600px){.nav-quote{display:none}}
+@media(max-width:560px){.brand-t{font-size:15px}.brand img{height:40px;width:40px}.nav-btn{font-size:12.5px;padding:8px 12px}.nav-acts{gap:6px}.nav-in{gap:10px}}
+@media(max-width:430px){.brand-t{display:none}}
 
 /* hero */
 .hero{position:relative;background:var(--ink);color:#fff;overflow:hidden}
-.hero-in{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:center;padding:60px 0 66px}
+.hero-in{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:center;padding-top:60px;padding-bottom:66px}
 .hero h1{font-size:clamp(40px,6vw,72px);color:#fff;line-height:.96}
 .hero h1 span{color:var(--green-l)}
 .hero .sub{margin-top:18px;font-size:18px;max-width:480px;color:#C7CBD1}
@@ -131,7 +132,7 @@ h3{font-size:22px}
   border-radius:8px;padding:11px 16px;font-weight:900;font-size:14px;text-transform:uppercase;
   letter-spacing:.02em;box-shadow:0 12px 26px rgba(0,0,0,.34);line-height:1.1}
 .hero-photo .badge small{display:block;font-weight:700;font-size:11px;opacity:.8}
-@media(max-width:940px){.hero-in{grid-template-columns:1fr;gap:28px;padding:42px 0 46px}
+@media(max-width:940px){.hero-in{grid-template-columns:1fr;gap:28px;padding-top:42px;padding-bottom:46px}
   .hero-copy{order:1}.hero-photo{order:2}.hero-photo .badge{left:10px}}
 
 /* ===== TOOL ===== */
@@ -171,7 +172,7 @@ h3{font-size:22px}
 
 /* trust bar */
 .trust{background:var(--ink);color:#fff}
-.trust-in{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;padding:20px 0}
+.trust-in{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;padding-top:20px;padding-bottom:20px}
 .trust-it{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.02em;text-transform:uppercase}
 .trust-it .ico{width:20px;height:20px;color:var(--green-l);stroke-width:2.3}
 @media(max-width:760px){.trust-in{gap:14px 22px;justify-content:flex-start}.trust-it{font-size:13.5px}}
